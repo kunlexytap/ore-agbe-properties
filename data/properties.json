@@ -1,0 +1,196 @@
+{
+  "categories": [
+    { "id": "residential", "label": "Residential" },
+    { "id": "urban", "label": "Urban" },
+    { "id": "rural", "label": "Rural" },
+    { "id": "savanna", "label": "Savanna" },
+    { "id": "industrial", "label": "Industrial" }
+  ],
+  "properties": [
+    {
+      "id": "new-bodija-executive-duplex",
+      "title": "4-Bedroom Executive Duplex in New Bodija",
+      "price": 125000000,
+      "category": "residential",
+      "type": "House",
+      "state": "Oyo",
+      "area": "New Bodija, Ibadan",
+      "size": "650 sqm",
+      "featured": true,
+      "images": [
+        "https://picsum.photos/seed/bodija-duplex-1/800/520",
+        "https://picsum.photos/seed/bodija-duplex-2/800/520",
+        "https://picsum.photos/seed/bodija-duplex-3/800/520"
+      ],
+      "description": "A spacious, newly finished 4-bedroom detached duplex tucked inside a serene gated close in New Bodija, Ibadan. Minutes from UI and Bodija Market, featuring a fitted kitchen, boys' quarters, and paved compound.",
+      "features": [
+        "Certificate of Occupancy (C of O)",
+        "24/7 Gated Security",
+        "All Rooms En-suite",
+        "Borehole & Water Treatment",
+        "1-Room Boys' Quarters (BQ)"
+      ]
+    },
+    {
+      "id": "moniya-dry-port-industrial-plots",
+      "title": "2-Acre Industrial Land Near Moniya Dry Port",
+      "price": 68000000,
+      "category": "industrial",
+      "type": "Land",
+      "state": "Oyo",
+      "area": "Moniya, Ibadan",
+      "size": "2 Acres",
+      "featured": true,
+      "images": [
+        "https://picsum.photos/seed/moniya-land-1/800/520",
+        "https://picsum.photos/seed/moniya-land-2/800/520",
+        "https://picsum.photos/seed/moniya-land-3/800/520"
+      ],
+      "description": "Flat, dry, and easily accessible commercial-industrial acreage positioned along the Lagos–Ibadan rail and Moniya Inland Dry Port corridor. Ideal for warehousing, agro-processing, or logistics.",
+      "features": [
+        "Registered Survey & Deed of Assignment",
+        "Direct Trailer Access Road",
+        "Close to Lagos-Ibadan Rail Station",
+        "High-Voltage Power Line Nearby"
+      ]
+    },
+    {
+      "id": "iseyin-savanna-farmland",
+      "title": "10-Acre Fertile Savanna Estate & Agro Land",
+      "price": 18500000,
+      "category": "savanna",
+      "type": "Land",
+      "state": "Oyo",
+      "area": "Iseyin, Oyo State",
+      "size": "10 Acres",
+      "featured": true,
+      "images": [
+        "https://picsum.photos/seed/iseyin-savanna-1/800/520",
+        "https://picsum.photos/seed/iseyin-savanna-2/800/520",
+        "https://picsum.photos/seed/iseyin-savanna-3/800/520"
+      ],
+      "description": "Expansive open grassland in Iseyin's rich derived savanna belt, suitable for mechanized farming, ranching, or eco-resort development. Gently rolling terrain with year-round stream boundary.",
+      "features": [
+        "Verified Family & Community Excision",
+        "Registered Survey Plan",
+        "All-Season Motorable Earth Road",
+        "Natural Stream Access"
+      ]
+    },
+    {
+      "id": "ogbomoso-rural-homestead-plots",
+      "title": "Peaceful Half-Acre Homestead Plots in Ogbomoso",
+      "price": 6500000,
+      "category": "rural",
+      "type": "Land",
+      "state": "Oyo",
+      "area": "Ogbomoso North, Oyo State",
+      "size": "1,800 sqm (3 Plots)",
+      "featured": false,
+      "images": [
+        "https://picsum.photos/seed/ogbomoso-rural-1/800/520",
+        "https://picsum.photos/seed/ogbomoso-rural-2/800/520",
+        "https://picsum.photos/seed/ogbomoso-rural-3/800/520"
+      ],
+      "description": "Quiet countryside plots surrounded by mature cashew and mango trees on the outskirts of Ogbomoso. Great for retirement bungalows, weekend retreats, or small-scale poultry and orchard farming.",
+      "features": [
+        "Free from Government Acquisition",
+        "Dry Table Land",
+        "Perimeter Beacons Installed",
+        "10 Minutes to Ogbomoso–Ilorin Expressway"
+      ]
+    },
+    {
+      "id": "akobo-urban-commercial-plaza",
+      "title": "Modern 2-Storey Commercial Plaza in Akobo",
+      "price": 165000000,
+      "category": "urban",
+      "type": "Commercial",
+      "state": "Oyo",
+      "area": "Akobo, Ibadan",
+      "size": "900 sqm",
+      "featured": false,
+      "images": [
+        "https://picsum.photos/seed/akobo-urban-1/800/520",
+        "https://picsum.photos/seed/akobo-urban-2/800/520",
+        "https://picsum.photos/seed/akobo-urban-3/800/520"
+      ],
+      "description": "High-visibility corner-piece commercial building in bustling Akobo, Ibadan. Features 8 retail shop bays on the ground floor and open-plan office suites upstairs with ample customer parking.",
+      "features": [
+        "Governor's Consent",
+        "Corner-Piece Highway Frontage",
+        "12-Car Interlocked Parking Lot",
+        "Dedicated Transformer Connection"
+      ]
+    },
+    {
+      "id": "agbara-ogun-warehouse-facility",
+      "title": "1,200 sqm Factory & Warehouse in Agbara Zone",
+      "price": 240000000,
+      "category": "industrial",
+      "type": "Warehouse",
+      "state": "Ogun",
+      "area": "Agbara Industrial Estate, Ogun",
+      "size": "2,500 sqm Total Plot",
+      "featured": false,
+      "images": [
+        "https://picsum.photos/seed/agbara-warehouse-1/800/520",
+        "https://picsum.photos/seed/agbara-warehouse-2/800/520",
+        "https://picsum.photos/seed/agbara-warehouse-3/800/520"
+      ],
+      "description": "Turnkey industrial warehouse with high eaves, reinforced heavy-duty flooring, loading bays, and an attached administrative office block inside Ogun State's premier manufacturing hub.",
+      "features": [
+        "Certificate of Occupancy (C of O)",
+        "Heavy-Duty Concrete Floor",
+        "3-Phase Industrial Power Supply",
+        "2 Container Loading Bays"
+      ]
+    },
+    {
+      "id": "lekki-phase1-urban-terrace",
+      "title": "3-Bedroom Smart Terrace in Lekki Phase 1",
+      "price": 195000000,
+      "category": "urban",
+      "type": "House",
+      "state": "Lagos",
+      "area": "Lekki Phase 1, Lagos",
+      "size": "380 sqm",
+      "featured": true,
+      "images": [
+        "https://picsum.photos/seed/lekki-terrace-1/800/520",
+        "https://picsum.photos/seed/lekki-terrace-2/800/520",
+        "https://picsum.photos/seed/lekki-terrace-3/800/520"
+      ],
+      "description": "Contemporary urban living in the heart of Lekki Phase 1. Enjoy flood-free interlocked streets, smart-lock entry, double-glazed windows, and quick access to Victoria Island.",
+      "features": [
+        "Governor's Consent",
+        "24-Hour Estate Power & Security",
+        "Fitted Kitchen with Heat Extractor",
+        "Private Car Port for 2 SUVs"
+      ]
+    },
+    {
+      "id": "gwarinpa-abuja-residential-bungalow",
+      "title": "3-Bedroom Detached Bungalow in Gwarinpa",
+      "price": 92000000,
+      "category": "residential",
+      "type": "House",
+      "state": "Abuja (FCT)",
+      "area": "Gwarinpa Estate, Abuja",
+      "size": "550 sqm",
+      "featured": false,
+      "images": [
+        "https://picsum.photos/seed/abuja-bungalow-1/800/520",
+        "https://picsum.photos/seed/abuja-bungalow-2/800/520",
+        "https://picsum.photos/seed/abuja-bungalow-3/800/520"
+      ],
+      "description": "Well-maintained family bungalow on a tree-lined avenue in Gwarinpa, Abuja. Features generous backyard space, a gatehouse, and close proximity to schools and supermarkets.",
+      "features": [
+        "FCDA Allocation & R of O",
+        "Spacious Fenced Compound",
+        "Security Gatehouse",
+        "Tarred Street with Streetlights"
+      ]
+    }
+  ]
+}

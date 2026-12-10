@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Properties for Sale | Ore Agbe Properties</title>
+  <meta
+    name="description"
+    content="Search and filter verified land, homes, savanna farms, and industrial properties across Oyo State and Nigeria."
+  />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- main.js provides shared helpers; listings.js handles search & filtering -->
+  <script src="js/main.js" defer></script>
+  <script src="js/listings.js" defer></script>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-name">Ore Agbe</span>
+        <span class="brand-sub">Properties</span>
+      </a>
+
+      <button
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+      >
+        Menu
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="listings.html" class="active">Properties</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>Properties for Sale</h1>
+        <p>Filter by area category, state, price range in Naira, or property type.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Search & Filter Controls -->
+        <div class="filter-box" aria-label="Property filters">
+          <div class="filter-grid">
+            <div class="filter-group">
+              <label for="search-input">Search Location or Keyword</label>
+              <input
+                type="search"
+                id="search-input"
+                placeholder="e.g. Bodija, Iseyin, duplex..."
+              />
+            </div>
+
+            <div class="filter-group">
+              <label for="state-filter">State</label>
+              <select id="state-filter">
+                <option value="all">All States</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="type-filter">Property Type</label>
+              <select id="type-filter">
+                <option value="all">All Types</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="price-filter">Price Range (₦)</label>
+              <select id="price-filter">
+                <option value="all">Any Price</option>
+                <option value="under-25m">Under ₦25 Million</option>
+                <option value="25m-100m">₦25 Million – ₦100 Million</option>
+                <option value="above-100m">Above ₦100 Million</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Category Filter Buttons (Populated from properties.json) -->
+          <div id="category-chips" class="filter-chips" aria-label="Category filter">
+            <button type="button" class="chip active" data-category="all">All Categories</button>
+          </div>
+        </div>
+
+        <!-- Results Counter & Reset Button -->
+        <div class="results-bar">
+          <p id="results-count">Loading properties...</p>
+          <button type="button" id="reset-filters" class="btn btn-outline-dark">
+            Reset Filters
+          </button>
+        </div>
+
+        <!-- Property Cards Appear Here -->
+        <div id="listings-grid" class="property-grid">
+          <p class="loading-text">Loading properties...</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Ore Agbe Properties</h3>
+        <p>
+          Residential, urban, rural, savanna, and industrial real estate across Oyo
+          State and Nigeria.
+        </p>
+      </div>
+
+      <div>
+        <h4>Pages</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="listings.html">All Properties</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Office (Sample Details)</h4>
+        <ul class="footer-links">
+          <li>Ring Road, Ibadan, Oyo State</li>
+          <li>Phone / WhatsApp: +234 800 000 0000</li>
+          <li>Email: hello@oreagbeproperties.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> Ore Agbe Properties. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
