@@ -18,9 +18,7 @@
       "size": "650 sqm",
       "featured": true,
       "images": [
-        "https://picsum.photos/seed/bodija-duplex-1/800/520",
-        "https://picsum.photos/seed/bodija-duplex-2/800/520",
-        "https://picsum.photos/seed/bodija-duplex-3/800/520"
+        "images/bodija.png"
       ],
       "description": "A spacious, newly finished 4-bedroom detached duplex tucked inside a serene gated close in New Bodija, Ibadan. Minutes from UI and Bodija Market, featuring a fitted kitchen, boys' quarters, and paved compound.",
       "features": [
@@ -42,9 +40,7 @@
       "size": "2 Acres",
       "featured": true,
       "images": [
-        "https://picsum.photos/seed/moniya-land-1/800/520",
-        "https://picsum.photos/seed/moniya-land-2/800/520",
-        "https://picsum.photos/seed/moniya-land-3/800/520"
+        "images/moniya.png"
       ],
       "description": "Flat, dry, and easily accessible commercial-industrial acreage positioned along the Lagos–Ibadan rail and Moniya Inland Dry Port corridor. Ideal for warehousing, agro-processing, or logistics.",
       "features": [
@@ -65,9 +61,7 @@
       "size": "10 Acres",
       "featured": true,
       "images": [
-        "https://picsum.photos/seed/iseyin-savanna-1/800/520",
-        "https://picsum.photos/seed/iseyin-savanna-2/800/520",
-        "https://picsum.photos/seed/iseyin-savanna-3/800/520"
+        "images/iseyin.png"
       ],
       "description": "Expansive open grassland in Iseyin's rich derived savanna belt, suitable for mechanized farming, ranching, or eco-resort development. Gently rolling terrain with year-round stream boundary.",
       "features": [
@@ -88,9 +82,7 @@
       "size": "1,800 sqm (3 Plots)",
       "featured": false,
       "images": [
-        "https://picsum.photos/seed/ogbomoso-rural-1/800/520",
-        "https://picsum.photos/seed/ogbomoso-rural-2/800/520",
-        "https://picsum.photos/seed/ogbomoso-rural-3/800/520"
+        "images/ogbomoso.png"
       ],
       "description": "Quiet countryside plots surrounded by mature cashew and mango trees on the outskirts of Ogbomoso. Great for retirement bungalows, weekend retreats, or small-scale poultry and orchard farming.",
       "features": [
@@ -111,9 +103,7 @@
       "size": "900 sqm",
       "featured": false,
       "images": [
-        "https://picsum.photos/seed/akobo-urban-1/800/520",
-        "https://picsum.photos/seed/akobo-urban-2/800/520",
-        "https://picsum.photos/seed/akobo-urban-3/800/520"
+        "images/akobo.png"
       ],
       "description": "High-visibility corner-piece commercial building in bustling Akobo, Ibadan. Features 8 retail shop bays on the ground floor and open-plan office suites upstairs with ample customer parking.",
       "features": [
@@ -134,9 +124,7 @@
       "size": "2,500 sqm Total Plot",
       "featured": false,
       "images": [
-        "https://picsum.photos/seed/agbara-warehouse-1/800/520",
-        "https://picsum.photos/seed/agbara-warehouse-2/800/520",
-        "https://picsum.photos/seed/agbara-warehouse-3/800/520"
+        "images/agbara.png"
       ],
       "description": "Turnkey industrial warehouse with high eaves, reinforced heavy-duty flooring, loading bays, and an attached administrative office block inside Ogun State's premier manufacturing hub.",
       "features": [
@@ -157,9 +145,7 @@
       "size": "380 sqm",
       "featured": true,
       "images": [
-        "https://picsum.photos/seed/lekki-terrace-1/800/520",
-        "https://picsum.photos/seed/lekki-terrace-2/800/520",
-        "https://picsum.photos/seed/lekki-terrace-3/800/520"
+        "images/lekki.png"
       ],
       "description": "Contemporary urban living in the heart of Lekki Phase 1. Enjoy flood-free interlocked streets, smart-lock entry, double-glazed windows, and quick access to Victoria Island.",
       "features": [
@@ -180,9 +166,7 @@
       "size": "550 sqm",
       "featured": false,
       "images": [
-        "https://picsum.photos/seed/abuja-bungalow-1/800/520",
-        "https://picsum.photos/seed/abuja-bungalow-2/800/520",
-        "https://picsum.photos/seed/abuja-bungalow-3/800/520"
+        "images/gwarinpa.png"
       ],
       "description": "Well-maintained family bungalow on a tree-lined avenue in Gwarinpa, Abuja. Features generous backyard space, a gatehouse, and close proximity to schools and supermarkets.",
       "features": [
