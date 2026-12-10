@@ -68,7 +68,7 @@ function createPropertyCard(property, categoryLabel) {
   `;
 }
 
-// Make these helper functions available to listings.js and property.js later
+// Make these helper functions available to listings.js and property.js
 window.OreAgbe = {
   WHATSAPP_NUMBER,
   formatNaira,
@@ -98,12 +98,17 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 3. If we are on the Home Page, load categories and featured properties
+  // 3. Home Page: load categories and featured properties
   const categoryGrid = document.getElementById("category-grid");
   const featuredGrid = document.getElementById("featured-grid");
-
   if (categoryGrid || featuredGrid) {
     initHomePage(categoryGrid, featuredGrid);
+  }
+
+  // 4. Contact Page: pre-fill property interest & handle form submission
+  const contactForm = document.getElementById("contact-form");
+  if (contactForm) {
+    initContactForm(contactForm);
   }
 });
 
@@ -113,13 +118,11 @@ async function initHomePage(categoryGrid, featuredGrid) {
     const categories = data.categories || [];
     const properties = data.properties || [];
 
-    // Create a quick lookup map, e.g. { savanna: "Savanna", ... }
     const categoryMap = {};
     categories.forEach((cat) => {
       categoryMap[cat.id] = cat.label;
     });
 
-    // Render clickable category boxes
     if (categoryGrid) {
       categoryGrid.innerHTML = categories
         .map((cat) => {
@@ -135,7 +138,6 @@ async function initHomePage(categoryGrid, featuredGrid) {
         .join("");
     }
 
-    // Render only properties marked "featured": true
     if (featuredGrid) {
       const featured = properties.filter((p) => p.featured);
       featuredGrid.innerHTML = featured
@@ -154,4 +156,55 @@ async function initHomePage(categoryGrid, featuredGrid) {
       featuredGrid.innerHTML = `<p class="loading-text">Unable to load featured properties right now.</p>`;
     }
   }
+}
+
+/* =========================================================
+   CONTACT PAGE FORM HANDLER
+   ========================================================= */
+function initContactForm(contactForm) {
+  const propertyInput = document.getElementById("property-interest");
+  const statusBox = document.getElementById("form-status");
+
+  // If the visitor came from a property page (?property=...), pre-fill the box
+  const params = new URLSearchParams(window.location.search);
+  const requestedProperty = params.get("property");
+  if (requestedProperty && propertyInput) {
+    propertyInput.value = requestedProperty;
+  }
+
+  contactForm.addEventListener("submit", (event) => {
+    // Stop the page from refreshing when submitted
+    event.preventDefault();
+
+    const name = document.getElementById("visitor-name").value.trim();
+    const phone = document.getElementById("visitor-phone").value.trim();
+    const email = document.getElementById("visitor-email").value.trim();
+    const property = propertyInput ? propertyInput.value.trim() : "";
+    const message = document.getElementById("visitor-message").value.trim();
+
+    // Build a formatted WhatsApp message so the enquiry can be sent in one tap
+    const summaryLines = [
+      `Hello Ore Agbe Properties,`,
+      `Name: ${name}`,
+      `Phone: ${phone}`,
+      email ? `Email: ${email}` : null,
+      property ? `Property: ${property}` : null,
+      `Message: ${message}`
+    ].filter(Boolean);
+
+    const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+      summaryLines.join("\n")
+    )}`;
+
+    statusBox.innerHTML = `
+      Thank you, ${name}! Your enquiry is ready.
+      <div style="margin-top: 0.65rem;">
+        <a href="${whatsappUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+          Send Directly on WhatsApp Now
+        </a>
+      </div>
+    `;
+    statusBox.classList.add("show");
+    contactForm.reset();
+  });
 }

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Property Details | Ore Agbe Properties</title>
+  <meta
+    name="description"
+    content="View full property details, photo gallery, title documentation, location, and Naira price."
+  />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+  <script src="js/property.js" defer></script>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-name">Ore Agbe</span>
+        <span class="brand-sub">Properties</span>
+      </a>
+
+      <button
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+      >
+        Menu
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="listings.html" class="active">Properties</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <!-- Breadcrumb Navigation Trail -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> /
+        <a href="listings.html">Properties</a> /
+        <span id="breadcrumb-title">Property Details</span>
+      </nav>
+
+      <!-- JavaScript fills this container with the photo gallery & full details -->
+      <div id="property-detail">
+        <p class="loading-text">Loading property details...</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Ore Agbe Properties</h3>
+        <p>
+          Residential, urban, rural, savanna, and industrial real estate across Oyo
+          State and Nigeria.
+        </p>
+      </div>
+
+      <div>
+        <h4>Pages</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="listings.html">All Properties</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Office (Sample Details)</h4>
+        <ul class="footer-links">
+          <li>Moniya, Ibadan, Oyo State</li>
+          <li>Phone / WhatsApp: +234 800 000 0000</li>
+          <li>Email: hello@oreagbeproperties.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> Ore Agbe Properties. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Ore Agbe Properties</title>
+  <meta
+    name="description"
+    content="Contact Ore Agbe Properties by WhatsApp, phone, email, or inspection request form in Ibadan, Oyo State."
+  />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-name">Ore Agbe</span>
+        <span class="brand-sub">Properties</span>
+      </a>
+
+      <button
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+      >
+        Menu
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="listings.html">Properties</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>Contact &amp; Site Inspection</h1>
+        <p>Speak directly with our team or request a viewing in Oyo State and beyond.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <!-- Left: Direct Contact Details (Sample Details) -->
+        <div class="info-card">
+          <p class="eyebrow">Direct Channels</p>
+          <h2>Reach Ore Agbe Properties</h2>
+          <p style="color: var(--color-muted); margin: 0.5rem 0 1.25rem;">
+            Have a question about land titles, payment plans, or scheduling an inspection?
+            Use any of the options below (sample contact details—replace later).
+          </p>
+
+          <ul class="detail-facts">
+            <li>
+              <strong>Office Address:</strong><br />
+              Moniya, Ibadan, Oyo State, Nigeria
+            </li>
+            <li>
+              <strong>Phone Number:</strong><br />
+              <a href="tel:+2348000000000" style="color: var(--color-primary); font-weight: 600;">
+                +234 800 000 0000
+              </a>
+            </li>
+            <li>
+              <strong>Email Address:</strong><br />
+              <a href="mailto:hello@oreagbeproperties.com" style="color: var(--color-primary); font-weight: 600;">
+                hello@oreagbeproperties.com
+              </a>
+            </li>
+            <li>
+              <strong>Inspection Hours:</strong><br />
+              Monday – Saturday: 8:30 AM – 5:30 PM
+            </li>
+          </ul>
+
+          <a
+            href="https://wa.me/2348000000000?text=Hello%20Ore%20Agbe%20Properties%2C%20I%20would%20like%20to%20make%20an%20enquiry."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whatsapp"
+            style="width: 100%;"
+          >
+            Chat Directly on WhatsApp
+          </a>
+        </div>
+
+        <!-- Right: Inspection & Enquiry Form -->
+        <div class="info-card">
+          <p class="eyebrow">Send a Message</p>
+          <h2 style="margin-bottom: 1rem;">Book an Inspection or Enquire</h2>
+
+          <form id="contact-form" class="contact-form">
+            <div class="filter-group">
+              <label for="visitor-name">Your Full Name *</label>
+              <input
+                type="text"
+                id="visitor-name"
+                name="name"
+                placeholder="e.g. Adebayo Ogunleye"
+                required
+              />
+            </div>
+
+            <div class="filter-group">
+              <label for="visitor-phone">Phone / WhatsApp Number *</label>
+              <input
+                type="tel"
+                id="visitor-phone"
+                name="phone"
+                placeholder="e.g. 0803 123 4567"
+                required
+              />
+            </div>
+
+            <div class="filter-group">
+              <label for="visitor-email">Email Address (Optional)</label>
+              <input
+                type="email"
+                id="visitor-email"
+                name="email"
+                placeholder="e.g. name@example.com"
+              />
+            </div>
+
+            <div class="filter-group">
+              <label for="property-interest">Property of Interest (Optional)</label>
+              <input
+                type="text"
+                id="property-interest"
+                name="property"
+                placeholder="e.g. 4-Bedroom Executive Duplex in New Bodija"
+              />
+            </div>
+
+            <div class="filter-group">
+              <label for="visitor-message">How Can We Help? *</label>
+              <textarea
+                id="visitor-message"
+                name="message"
+                rows="4"
+                placeholder="Preferred inspection date, questions about titles, or budget..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Enquiry</button>
+
+            <!-- Confirmation message shown by JavaScript after submitting -->
+            <div id="form-status" class="form-status" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Ore Agbe Properties</h3>
+        <p>
+          Residential, urban, rural, savanna, and industrial real estate across Oyo
+          State and Nigeria.
+        </p>
+      </div>
+
+      <div>
+        <h4>Pages</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="listings.html">All Properties</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Office (Sample Details)</h4>
+        <ul class="footer-links">
+          <li>Moniya, Ibadan, Oyo State</li>
+          <li>Phone / WhatsApp: +234 800 000 0000</li>
+          <li>Email: hello@oreagbeproperties.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> Ore Agbe Properties. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
